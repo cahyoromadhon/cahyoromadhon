@@ -1,8 +1,9 @@
 Welcome to my GitHub profile!  
-I am a passionate blockchain developer with a primary focus on the **Sui blockchain** ecosystem. My work revolves around building secure, scalable, and innovative decentralized applications (dApps) using Move language and Sui infrastructure.
+I am a Smart Contract & Protocol Engineer specializing in the **EVM (Solidity)** and **SVM (Move)** ecosystems. My work revolves around architecting gasless intent settlement engines, decentralized escrow protocols, and on-chain payment infrastructure using Solidity, Move, Rust, and TypeScript.
 
 ### Let's Connect
-- [Twitter](https://twitter.com/cahyorom)
+- [Portfolio](https://cahyorom.site)
+- [X (Twitter)](https://x.com/cahyorom)
 - [Telegram](https://t.me/brocahyo)
 
-Feel free to check out my repositories, suggest improvements, or reach out for collaboration on Sui blockchain projects!
+Feel free to explore my repositories, review my smart contract architectures, or reach out for collaboration on Web3 protocol engineering and security projects!
